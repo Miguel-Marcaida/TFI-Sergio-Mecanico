@@ -14,15 +14,15 @@ Cada caso de uso tiene su propia página con la especificación completa (actore
 
 | ID | Caso de Uso | Actores principales | Ficha | Diagramas incluidos |
 | :--- | :--- | :--- | :--- | :--- |
-| **CU-01** | Solicitar turno | Cliente, Recepcionista | [Ver CU-01](./cu-01-solicitar-turno) | Secuencia y Modelo de Análisis |
-| **CU-02** | Registrar vehículo | Recepcionista, Cliente | [Ver CU-02](./cu-02-registrar-vehiculo) | Secuencia y Modelo de Análisis |
-| **CU-03** | Registrar diagnóstico técnico | Mecánico | [Ver CU-03](./cu-03-registrar-diagnostico) | Secuencia y Modelo de Análisis |
-| **CU-04** | Confeccionar presupuesto | Recepcionista / Mecánico | [Ver CU-04](./cu-04-confeccionar-presupuesto) | Secuencia y Modelo de Análisis |
-| **CU-05** | Registrar aprobación del presupuesto | Recepcionista, Cliente | [Ver CU-05](./cu-05-registrar-aprobacion-presupuesto) | Secuencia y Modelo de Análisis |
-| **CU-06** | Registrar orden de trabajo | Recepcionista / Mecánico | [Ver CU-06](./cu-06-registrar-orden-de-trabajo) | Secuencia y Modelo de Análisis |
-| **CU-07** | Registrar control final de calidad | Mecánico / Responsable | [Ver CU-07](./cu-07-registrar-control-calidad) | Secuencia y Modelo de Análisis |
-| **CU-08** | Crear factura y registrar pago | Cajero / Recepcionista, Cliente | [Ver CU-08](./cu-08-crear-factura-registrar-pago) | Secuencia y Modelo de Análisis |
-| **CU-09** | Entregar vehículo | Recepcionista / Responsable, Cliente | [Ver CU-09](./cu-09-entregar-vehiculo) | Secuencia y Modelo de Análisis |
+| CU-01 | Solicitar turno | Recepcionista | [Ver CU-01](/03-casos-de-uso-y-uml/cu-01-solicitar-turno) | Secuencia y Modelo de Análisis |
+| CU-02 | Registrar vehículo | Recepcionista | [Ver CU-02](/03-casos-de-uso-y-uml/cu-02-registrar-vehiculo) | Secuencia y Modelo de Análisis |
+| CU-03 | Registrar diagnóstico técnico | Mecánico | [Ver CU-03](/03-casos-de-uso-y-uml/cu-03-registrar-diagnostico) | Secuencia y Modelo de Análisis |
+| CU-04 | Confeccionar presupuesto | Dueño | [Ver CU-04](/03-casos-de-uso-y-uml/cu-04-confeccionar-presupuesto) | Secuencia y Modelo de Análisis |
+| CU-05 | Registrar aprobación del presupuesto | Dueño | [Ver CU-05](/03-casos-de-uso-y-uml/cu-05-registrar-aprobacion-presupuesto) | Secuencia y Modelo de Análisis |
+| CU-06 | Registrar orden de trabajo | Mecánico | [Ver CU-06](/03-casos-de-uso-y-uml/cu-06-registrar-orden-de-trabajo) | Secuencia y Modelo de Análisis |
+| CU-07 | Registrar control final de calidad | Mecánico | [Ver CU-07](/03-casos-de-uso-y-uml/cu-07-registrar-control-calidad) | Secuencia y Modelo de Análisis |
+| CU-08 | Crear factura y registrar pago | Dueño | [Ver CU-08](/03-casos-de-uso-y-uml/cu-08-crear-factura-registrar-pago) | Secuencia y Modelo de Análisis |
+| CU-09 | Entregar vehículo | Recepcionista | [Ver CU-09](/03-casos-de-uso-y-uml/cu-09-entregar-vehiculo) | Secuencia y Modelo de Análisis |
 
 ## 3. Modelo del Dominio
 
