@@ -33,6 +33,15 @@
 
 ![Diagrama de Secuencia - CU-09 Entrega de Vehículo](/images/avance3/ds9-entregar-vehiculo.png)
 
+## Contrato
+
+| Sección | Contenido |
+| :--- | :--- |
+| **Operación** | `confirmarEntrega()` |
+| **Referencias cruzadas** | CU-09: Entregar vehículo / DS-09 |
+| **Precondiciones** | 1. La instancia de **OrdenDeTrabajo** debe estar en estado "Pagado".<br>2. El control técnico debe estar aprobado. |
+| **Postcondiciones** | 1. El estado de la instancia de **OrdenDeTrabajo** cambió a "Entregada". (Afecta al Modelo del Dominio). |
+
 ## Modelo de Análisis
 
 ![Modelo de Análisis - CU-09 Entrega de Vehículo](/images/avance3/ma9-entregar-vehiculo.png)

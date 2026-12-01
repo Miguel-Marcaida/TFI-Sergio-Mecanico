@@ -30,6 +30,15 @@
 
 ![Diagrama de Secuencia - CU-06 Registrar orden de Trabajo](/images/avance3/ds6-registrar-OT.png)
 
+## Contrato
+
+| Sección | Contenido |
+| :--- | :--- |
+| **Operación** | `confirmarActualizacion()` |
+| **Referencias cruzadas** | CU-06: Registrar orden de trabajo / DS-06 |
+| **Precondiciones** | 1. Debe existir una instancia de **OrdenDeTrabajo**.<br>2. Los detalles de reparación y horas deben estar ingresados. |
+| **Postcondiciones** | 1. Los atributos de la instancia de **OrdenDeTrabajo** se actualizaron. (Afecta al Modelo del Dominio). |
+
 ## Modelo de Análisis
 
 ![Modelo de Análisis - CU-06 Registrar orden de Trabajo](/images/avance3/ma6-registrar-OT.png)

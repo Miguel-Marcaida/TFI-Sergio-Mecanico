@@ -34,6 +34,15 @@
 
 ![Diagrama de Secuencia - CU-08 Crear factura y registrar pago](/images/avance3/ds8-crear-factura-registrar-pago.png)
 
+## Contrato
+
+| Sección | Contenido |
+| :--- | :--- |
+| **Operación** | `confirmarPago()` |
+| **Referencias cruzadas** | CU-08: Crear factura y registrar pago / DS-08 |
+| **Precondiciones** | 1. Debe existir una instancia de **Factura**.<br>2. Los datos del medio de pago deben estar ingresados y validados. |
+| **Postcondiciones** | 1. Se creó una instancia de **Pago** y se **asoció** a la **Factura**. (Afecta al Modelo del Dominio).<br>2. Se actualizó el estado de la cuenta del cliente. |
+
 ## Modelo de Análisis
 
 ![Modelo de Análisis - CU-08 Crear factura y registrar pago](/images/avance3/ma8-crear-factura-resgistrar-pago.png)

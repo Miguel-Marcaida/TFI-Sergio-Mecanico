@@ -34,6 +34,15 @@
 
 ![Diagrama de Secuencia - CU-03 Registrar diagnóstico técnico](/images/avance3/ds3-registrar-diagnostico.png)
 
+## Contrato
+
+| Sección | Contenido |
+| :--- | :--- |
+| **Operación** | `confirmarDiagnostico()` |
+| **Referencias cruzadas** | CU-03: Registrar diagnóstico técnico / DS-03 |
+| **Precondiciones** | 1. El objeto Vehículo debe estar instanciado y seleccionado.<br>2. Los códigos de error y la lista de repuestos deben estar ingresados y validados. |
+| **Postcondiciones** | 1. Se creó una instancia de **Diagnóstico** y se **asoció** al **Vehículo**. (Afecta al Modelo del Dominio). |
+
 ## Modelo de Análisis
 
 ![Modelo de Análisis - CU-03 Registrar diagnóstico técnico](/images/avance3/ma3-registrar-diagnostico.png)

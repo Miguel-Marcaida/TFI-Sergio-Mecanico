@@ -32,6 +32,14 @@
 
 ![Diagrama de Secuencia - CU-04 Confeccionar de Presupuesto](/images/avance3/ds4-confeccionar-presupuesto.png)
 
+## Contrato
+
+| Sección | Contenido |
+| :--- | :--- |
+| **Operación** | `confirmarGeneracionPresupuesto()` |
+| **Referencias cruzadas** | CU-04: Confeccionar presupuesto / DS-04 |
+| **Precondiciones** | 1. Debe existir una instancia de **Diagnóstico** previa.<br>2. Los costos de mano de obra deben estar ingresados. |
+| **Postcondiciones** | 1. Se creó una instancia de **Presupuesto** y se **asoció** al **Diagnóstico** y al **Vehículo**. (Afecta al Modelo del Dominio). |
 ## Modelo de Análisis
 
 ![Modelo de Análisis - CU-04 Confeccionar de Presupuesto](/images/avance3/ma4-confeccionar-presupuesto.png)

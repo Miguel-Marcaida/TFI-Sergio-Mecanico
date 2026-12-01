@@ -29,6 +29,15 @@
 
 ![Diagrama de Secuencia - CU-07 Registrar control final de calidad](/images/avance3/ds7-registrar-control-calidad.png)
 
+## Contrato
+
+| Sección | Contenido |
+| :--- | :--- |
+| **Operación** | `seleccionarControlExitoso()` |
+| **Referencias cruzadas** | CU-07: Registrar control final de calidad / DS-07 |
+| **Precondiciones** | 1. La instancia de **OrdenDeTrabajo** debe estar en estado "Control de Calidad". |
+| **Postcondiciones** | 1. El estado de la instancia de **OrdenDeTrabajo** cambió a "Finalizada". (Afecta al Modelo del Dominio). |
+
 ## Modelo de Análisis
 
 ![Modelo de Análisis - CU-07 Registrar control final de calidad](/images/avance3/ma7-registrar-control-calidad.png)

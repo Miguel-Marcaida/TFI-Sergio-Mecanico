@@ -34,6 +34,15 @@
 
 ![Diagrama de Secuencia - CU-01 Solicitar turno](/images/avance3/ds1-solicitar-turno.png)
 
+## Contrato
+
+| Sección | Contenido |
+| :--- | :--- |
+| **Operación** | `confirmarTurno(fecha, hora, motivo)` |
+| **Referencias cruzadas** | CU-01: Solicitar turno / DS-01 |
+| **Precondiciones** | 1. El objeto Turno debe estar instanciado con fecha, hora y motivo.<br>2. Los objetos Cliente y Vehículo deben existir e estar instanciados.<br>3. La disponibilidad en la agenda debe estar validada. |
+| **Postcondiciones** | 1. Se creó una instancia de **Turno** y se **asoció** a la instancia de **Cliente** y **Vehículo**. (Afecta al Modelo del Dominio). |
+
 ## Modelo de Análisis
 
 ![Modelo de Análisis - CU-01 Solicitar turno](/images/avance3/ma1-solicitar-turno.png)

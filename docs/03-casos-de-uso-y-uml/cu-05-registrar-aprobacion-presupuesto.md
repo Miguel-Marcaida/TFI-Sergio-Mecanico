@@ -26,6 +26,15 @@
 
 ![Diagrama de Secuencia - CU-05 Registrar aprobación del presupuesto](/images/avance3/ds5-registrar-aprob-presupuesto.png)
 
+## Contrato
+
+| Sección | Contenido |
+| :--- | :--- |
+| **Operación** | `registrarAprobacionCliente()` |
+| **Referencias cruzadas** | CU-05: Registrar aprobación del presupuesto / DS-05 |
+| **Precondiciones** | 1. Debe existir una instancia de **Presupuesto** vigente y asociada al Vehículo. |
+| **Postcondiciones** | 1. El atributo "aprobado" de la instancia de **Presupuesto** se actualizó a verdadero. (Afecta al Modelo del Dominio).<br>2. El estado del **Vehículo** cambió a "En Reparación". |
+
 ## Modelo de Análisis
 
 ![Modelo de Análisis - CU-05 Registrar aprobación del presupuesto](/images/avance3/ma5-registrar-aprob-presupuesto.png)

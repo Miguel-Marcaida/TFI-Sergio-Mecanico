@@ -32,6 +32,15 @@
 
 ![Diagrama de Secuencia - CU-02 Registrar vehículo](/images/avance3/ds2-registrar-vehiculo.png)
 
+## Contrato
+
+| Sección | Contenido |
+| :--- | :--- |
+| **Operación** | `confirmarDatos()` |
+| **Referencias cruzadas** | CU-02: Registrar vehículo / DS-02 |
+| **Precondiciones** | 1. El objeto Vehículo debe estar instanciado con patente, modelo y chasis.<br>2. El objeto Cliente debe existir e estar instanciado.<br>3. La patente y el chasis no deben existir en la base de datos. |
+| **Postcondiciones** | 1. Se creó una instancia de **Vehículo** y se **asoció** a la instancia de **Cliente**. (Afecta al Modelo del Dominio).<br>2. El Vehículo quedó con estado "Pendiente de Diagnóstico". |
+
 ## Modelo de Análisis
 
 ![Modelo de Análisis - CU-02 Registrar vehículo](/images/avance3/ma2-registrar-vehiculo.png)

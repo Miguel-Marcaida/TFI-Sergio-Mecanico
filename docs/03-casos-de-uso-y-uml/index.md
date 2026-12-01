@@ -32,6 +32,12 @@ El modelo del dominio sintetiza las entidades conceptuales del taller y sus rela
 
 ## 4. Diagrama de Transición de Estados
 
-Modela los cambios de estado de la Orden de Trabajo a lo largo de su ciclo de atención.
+Modela los cambios de estado de los objetos del sistema a lo largo de su ciclo de atención.
 
-![Diagrama de Transición de Estados](/images/avance3/diag-trans-estado-OT.png)
+### 4.1. Diagrama de Transición de Estados de la Orden de Trabajo
+
+![Diagrama de Transición de Estados - Orden de Trabajo](/images/avance3/diag-trans-estado-OT.png)
+
+### 4.2. Diagrama de Transición de Estados del Turno
+
+![Diagrama de Transición de Estados - Turno](/images/avance3/diag-trans-estado-Turno.png)
